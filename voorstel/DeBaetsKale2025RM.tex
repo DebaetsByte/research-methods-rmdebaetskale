@@ -1,0 +1,252 @@
+%==============================================================================
+% Paper Research Methods: onderzoeksvoorstel
+%==============================================================================
+
+\documentclass{hogent-article}
+\usepackage{pgfgantt}
+\usepackage{lipsum} % Voor vultekst
+
+% Invoegen bibliografiebestand
+\addbibresource{references.bib}
+
+% Informatie over de opleiding, het vak en soort opdracht
+\studyprogramme{Professionele bachelor toegepaste informatica}
+\course{Research Methods}
+\assignmenttype{Paper: Onderzoeksvoorstel}
+\academicyear{2024-2025}
+
+% TODO (fase 1): Werktitel
+\title{De toegankelijkheid van netwerkinfrastructuur in openbare ruimtes voor ouderen en mensen met een visuele beperking}
+
+% TODO (fase 1): Studentnaam en emailadres invullen
+\author{Renz De Baets}
+\email{renz.debaets@student.hogent.be}
+
+% TODO (fase 1): Medestudent
+% Schrijf je het voorstel in samenwerking met een medestudent? Geef dan de naam
+% en emailadres hier. Als je het voorstel alleen schrijft, verwijder dan deze
+% regels of zet ze in commentaar.
+\author{Metin Kale}
+\email{metin.kale@student.hogent.be}
+
+% TODO (fase 1): Geef hier de link naar jullie Github-repository
+\projectrepo{https://github.com/HoGentTIN/paper-research-methods-nl-24-25-rmdebaetskale}
+
+% Binnen welke specialisatierichting uit 3TI situeert dit onderzoek zich?
+% Kies uit deze lijst:
+%
+% - Mobile \& Enterprise development
+% - AI \& Data Engineering
+% - Functional \& Business Analysis
+% - System \& Network Administrator
+% - Mainframe Expert
+% - Als het onderzoek niet past binnen een van deze domeinen specifieer je deze
+%   zelf
+%
+\specialisation{System \& Network Administrator}
+% Geef hier enkele sleutelwoorden die je onderwerp beschrijven
+\keywords{Toegankelijkheid van netwerken, Digitale inclusie}
+
+\begin{document}
+
+\begin{abstract}
+  We leven in een tijd waarin bijna alles digitaal gebeurt, en dus is het belangrijk dat iedereen toegang heeft tot het internet en de digitale voorzieningen, ook in de openbare ruimtes.
+  Toch blijkt in de praktijk dat deze toegang niet voor iedereen vanzelfsprekend is. Vooral ouderen en mensen met een visuele beperking ervaren hindernissen bij het gebruik van de digitale infrastructuur, zoals de wifi netwerken in publieke omgevingen. Dit onderzoek richt zich op de vraag: ``Hoe toegankelijk is de netwerkinfrastructuur in openbare ruimtes voor ouderen en mensen met een visuele beperking?''. Het gaat na welke factoren de toegang tot publieke wifi netwerken moeilijk maken voor mensen met een beperking, met als doel de netwerkinfrastructuur inclusiever te maken.\vspace{1em}
+  
+  Voor dit onderzoek wordt een literatuuronderzoek uitgevoerd en wordt er gekeken naar hoe toegankelijk digitale voorzieningen zijn in openbare ruimtes. Op basis van de bevindingen worden er suggesties gedaan om de digitale infrastructuur voor iedereen gemakkelijker toegankelijk te maken.\vspace{1em}
+  
+  Er wordt verwacht dat het verbinden met publieke netwerken eenvoudiger wordt wanneer de instructies duidelijker zijn en het inloggen visueel beter ondersteund is. Daarom onderzoekt dit voorstel meerdere laagdrempelige oplossingen, waaronder wifi QR-codes, NFC-tags en toegankelijkere captive portals. Deze technieken kunnen het verbindingsproces versnellen en vooral voor ouderen en mensen met een visuele beperking aanzienlijk toegankelijker maken.
+\end{abstract}
+
+\tableofcontents
+
+\bigskip
+
+% TODO: EP3
+%
+% Als je dit voorstel indient in EP3, haal de tekst hieronder uit
+% commentaar en pas aan voor jouw situatie.
+%
+\paragraph{Opmerking: verbeteringen t.o.v.\ origineel voorstel}
+%
+% Beschrijf hier kort de verschillen en/of verbeteringen t.o.v. je originele
+% voorstel.
+\begin{itemize}
+    \item abstract bijgewerkt zodat deze nog klopt met informatie uit literatuurstudie
+    \item probleemdomein meer beschreven
+    \item opties openhouden door nog meer opties in de literatuurstudie op te zoeken
+    \item methodologie herschreven
+\end{itemize}
+
+
+% TODO: Bachelorproef
+% 
+% Neem je dit jaar ook de bachelorproef op? Haal dan de tekst hieronder
+% uit commentaar en pas aan voor jouw situatie.
+%
+%\paragraph{Opmerking}
+%
+% Ik neem dit jaar ook de bachelorproef op. De inhoud van dit onderzoeksvoorstel dient ook als het onderwerpvoor mijn bachelorproef. Mijn promotor is (Mr./Mevr.) X.\ Familienaam.
+%
+% Beschrijf de eventuele verschillen en/of verbeteringen in dit document t.o.v.\ jouw onderzoeksvoorstel dat je ingediend hebt voor de bachelorproef.
+
+\section{Inleiding}%
+\label{sec:inleiding}
+
+% TODO: (fase 1 - onderzoeksvraag formuleren)
+Het internet is tegenwoordig onmisbaar in het dagelijkse leven, steeds meer diensten gebeuren digitaal. Op openbare plaatsen zoals bibliotheken, gemeentehuizen of dienstencentra wordt verwacht dat mensen vlot gebruik kunnen maken van wifi netwerken.
+Uit onderzoek blijkt echter dat dit niet voor iedereen vanzelfsprekend is. Vooral ouderen en mensen met een visuele beperking hebben moeite met het gebruik van openbare wifi. De instructies zijn vaak niet duidelijk genoeg, het inloggen is ingewikkeld en er is vaak geen visuele ondersteuning beschikbaar. Deze beperkingen zorgen ervoor dat een grote groep mensen minder zelfstandig is in een samenleving die steeds digitaler wordt.
+\vspace{1em}
+
+Hoe toegankelijk is de netwerkinfrastructuur in openbare ruimtes voor ouderen en mensen met een visuele beperking? Deze vraag kan enkel beantwoord worden door volgende deelvragen te stellen:
+\begin{itemize}
+    \item Welke obstakels ervaren ouderen en mensen met een visuele beperking bij het verbinden met openbaar wifi in bijvoorbeeld bibliotheken, stadhuis of dienstencentra?
+    \item Hoe gebruiken ouderen en mensen met visuele beperkingen deze netwerkinfrastructuur momenteel?
+    \item Welke oplossingen bieden zich aan om netwerken toegankelijker te maken?
+    \item In hoeverre kunnen QR-codes bijdragen aan het verbeteren van de toegankelijkheid van draadloze netwerken in openbare ruimtes voor ouderen en mensen met een visuele beperking?
+    \item Hoe kunnen wifi login-portals in openbare ruimtes worden aangepast om te voldoen aan de toegankelijkheidsbehoeften van ouderen en mensen met een visuele beperking, inclusief spraaksoftware en vereenvoudigde interfaces?
+\end{itemize}
+
+Om deze vragen te kunnen beantwoorden wordt er voor dit onderzoek gefocust op ouderen en mensen met een lichte visuele beperking binnen openbare gebouwen. Het doel van het onderzoek is om te komen tot een wifi-standaard om ouderen en mensen met een lichte visuele beperking te ondersteunen om hun moeiteloos toegang te verlenen tot de netwerkinfrastructuur.
+
+
+
+\section{Literatuurstudie}%
+\label{sec:literatuurstudie}
+
+% TODO: (fase 3, 4 - literatuurstudie)
+
+\subsection{Het probleem}
+
+Eerst even het probleem schetsen. Door de toenemende digitalisering kunnen bepaalde groepen niet altijd even goed mee. Vooral ouderen blijken kwetsbaar te zijn in deze digitale ontwikkeling. Uit een onderzoek van \textcite{Statbel2024} blijkt dat 35\% van de 75- tot 89-jarigen nog nooit het internet heeft gebruikt.
+\vspace{1em}
+
+Daarnaast toont een studie van \textcite{Brotcorne2024} aan dat de leeftijdsgroep van 55 tot 74 jaar 55\% digitaal kwetsbaar is. Digitaal kwetsbaar betekent geen gebruik kunnen maken van internet of over zwakke digitale vaardigheden beschikken. Binnen deze leeftijdscategorie kan verder worden ingezoomd op de groep van 65- tot 74-jarigen, onder wie 61\% als kwetsbaren wordt beschouwd. Wat aantoont dat het essentieel is om deze leeftijdsgroepen mee te hebben in de digitale wereld.
+\vspace{1em}
+
+Door covid is er een duw in de rug van digitalisering, waardoor er minder fysieke hulpkiosken beschikbaar zijn. Wat aantoont dat het essentieel is om deze leeftijdsgroepen mee te hebben in de digitale wereld. Applicaties worden te vaak ontwikkeld door jonge mensen die niet stil staan bij de behoeften van ouderen \autocite{Campens2023}. Ouderen met een laag zelfbeeld durven niet te experimenteren met technologie, waardoor hun angst ervoor toeneemt \autocite{An_2024}.
+\vspace{1em}
+
+Volgens onderzoek van \textcite{Hamideh_Kerdar_2024} wordt er te weinig rekening gehouden met visueel beperkten. Zo worden bijvoorbeeld afbeeldingen getoond op een website en wordt er geen beschrijving toegevoegd. Mensen met slechtziendheid kunnen dan niet met behulp van hun technologie iets te weten komen over deze afbeelding.
+Daarnaast worden niet alle toegankelijkheidsmaatregelen gevolgd, websites bevatten geen gelijkaardige structuur met knoppen, menu’s.... De POUR-principes van de WCAG-richtlijnen worden niet gebruikt om evaluaties uit te voeren, de POUR-principes staan voor perceivability (waarneembaarheid), operability (bedienbaarheid), understandability (begrijpelijkheid) en robustness (robuustheid).
+\vspace{1em}
+
+Het internet wordt door ouderen niet allemaal op dezelfde manier gebruikt. Uit een onderzoek uitgevoerd door Human8 in opdracht van \textcite{DNSBelgium2024} blijkt er binnen de groep van 65-plussers in grote lijnen twee soorten gebruikers zijn. Aan de ene kant zijn er de actieve gebruikers: zij zijn vertrouwd met het internet, gebruiken meerdere toepassingen en staan open voor nieuwe digitale mogelijkheden. Aan de andere kant zijn er de basisgebruikers, zij beperken zich tot een paar eenvoudige acties op een apparaat zoals e-mails lezen of online bankieren, en voelen zich onzeker bij ingewikkeld digitale taken \autocite{DNSBelgium2024}.
+
+Verbinding maken met openbare wifi wordt door ouderen als moeilijk ervaren, zeker wanneer inloggen uit stappen bestaat of onduidelijk is. Ze zijn daarbij afhankelijk van hulp. Voor mensen met een visuele beperking is het nog lastiger, omdat inlogpagina’s niet goed werken met schermlezers of visuele hulpmiddelen.
+
+Zowel ouderen als mensen met een visuele beperking ondervinden dus drempels bij het gebruik van openbare wifi. Dit benadrukt de noodzaak van eenvoudige en toegankelijke oplossingen voor openbare wifi netwerken.
+%\vspace{1em}
+
+\subsection{Mogelijke oplossingen}
+
+Onderzoek van \textcite{DNSBelgium2024} toont aan dat vooral oudere, minder ervaren gebruikers afhaken wanneer digitale handelingen te complex worden. Vervolgens wordt de bijdrage van QR-codes besproken, deze kunnen een meer laagdrempelige oplossing zijn. Ze vereisen slechts het scannen van een code met een smartphone, waarna gebruikers automatisch worden doorgestuurd naar een verbindingspagina of waarbij de netwerkverbinding zelfs volledig automatisch tot stand komt. Volgens een studie over digitale toegankelijkheid kunnen QR-codes het gebruiksgemak van openbare wifi aanzienlijk vergroten, op voorwaarde dat ze duidelijk zichtbaar en compatibel zijn met ondersteunende technologie zoals schermlezers \autocite{Malwarebytes2024}.
+\vspace{1em}
+
+Daarnaast is het belangrijk dat QR-codes op een duidelijke en begrijpelijke manier worden aangeboden. Niet iedereen weet meteen wat ermee bedoeld wordt of hoe het werkt. Ouderen kunnen terughoudendheid ervaren bij het scannen van QR-codes, zoals aangegeven door \textcite{BIA2023}, vanwege onbekendheid met de technologie. Een korte uitleg op een simpele manier beschreven in de buurt van de QR-code, kan helpen om begrijpelijkheid en toegankelijkheid te vergroten. Daarnaast moeten er alternatieven aangeboden worden, zodat als mensen de QR-code toch niet kunnen scannen nog steeds manueel kunnen inloggen door het netwerknaam of SSID (Service Set Identifier) en wachtwoord erbij te plaatsen \autocite{BIA2023}.
+\vspace{1em}
+
+Volgens \textcite{VocalEyes2021} hebben in het Verenigd Koninkrijk 34\% van de deelgenomen personen zelfstandig al QR-Codes gescand. 39\% van de mensen hadden nog nooit een QR-code gescand en inclusief degenen die nog niet zelfstandig een code hebben gescand, zijn er 65\% van de deelnemers van het onderzoek met visuele beperktheid die begeleiding nodig hebben. Hieruit volgt de noodzaak van een overzichtelijke handleiding. Ook al kunnen QR-codes het inlogproces vereenvoudigen, vereisen ze een smartphone en visuele detectie, wat beperkingen oplegt voor zware slechtziendheid of blindheid.
+\vspace{1em}
+
+Veel ouderen en mensen met een visuele beperking ervaren aanzienlijke obstakels bij het verbinden met openbare wifi-netwerken. Onduidelijke inlogpagina’s, terugkerende verbindingsonderbrekingen en verwarrende loginprocedures zorgen vaak voor frustratie. Vooral wanneer schermlezers of vergrotingssoftware niet goed werken met deze netwerken, wordt zelfstandig verbinden bijna onmogelijk. \textcite{American2023} stellen dat meer dan 80 \% van visueel beperkte gebruikers dagelijks tegen digitale toegangsproblemen aanloopt. Daarnaast blijkt uit onderzoek dat kwetsbare groepen vaak afhankelijk zijn van openbare wifi, terwijl ze juist de vaardigheden of apparatuur missen om daar veilig en vlot gebruik van te maken \autocite{Brailleliga2025}.
+\vspace{1em}
+
+Het is ook mogelijk om meer zaken in te stellen in het netwerk aan de hand van een captive portal. Eerst en vooral wat is een wifi captive portal? Volgens \textcite{WBA2019} is een wifi internetportaal een webpagina waar een gebruiker naartoe wordt gestuurd als die gebruiker verbindt met een publiek wifi netwerk. Het dient vooral voor toegangscontrole wie op het netwerk komt om te surfen en door de noodzaak van menselijke interactie is het moeilijker om geautomatiseerd het netwerk aan te vallen. Hou bij het opstellen van wifi captive portal rekening met minder voor de hand liggende groepen, zoals ouderen en mensen met een beperking. Omdat er menselijke interactie wordt vereist om informatie te bevestigen of een taak uit te voeren zoals registratie en/of de goedkeuring van de voorwaarden. Om de dienst te vergemakkelijken zou slechts eenmalige aanmelden op het portaal voldoende moeten zijn. Dit kan geïmplementeerd worden door middel van Single Sign-On (SSO) of cookies en statusbeheer.
+\vspace{1em}
+
+Een alternatieve methode is Near Field Communication (NFC), dit wordt beschouwd als een toegankelijke en gebruiksvriendelijke methode om apparaten met een netwerk te verbinden, wat bijzonder waardevol is voor ouderen en mensen met een visuele beperking. In tegenstelling tot traditionele methodes waarbij complexe wachtwoorden moeten worden ingevoerd, vereist NFC enkel dat een apparaat kort bij het toegangspunt wordt gehouden om automatisch verbinding te maken met wifi. Deze techniek werd in 2014 toegevoegd aan Wi-Fi Protected Setup (WPS) en maakt het mogelijk om in openbare ruimtes snel en veilig verbinding te maken met het netwerk zonder visuele input. Zo draagt het bij aan een betere digitale inclusie \autocite{Vandeven2015}.
+\vspace{1em}
+
+De literatuurstudie toont aan dat ouderen en mensen met een visuele beperking significante obstakels ondervinden bij het gebruik van openbare wifi netwerken, voornamelijk door complexe inlogprocessen, ontoegankelijke captive portals en gebrek aan ondersteuning voor schermlezers en andere hulpmiddelen \autocite{WBA2019}. Tegelijkertijd biedt dit waardevolle kansen voor overheden en publieke instellingen om te investeren in inclusieve digitale infrastructuur. Door oplossingen in de praktijk te brengen en goed te evalueren wat werkt, kunnen openbare netwerken écht inclusiever worden. 
+
+
+% Refereren naar de literatuur kan met:
+% \autocite{BIBTEXKEY} => (Auteur, jaartal): voor een referentie tussen
+% haakjes, waar de auteursnaam GEEN onderdeel is van een zin.
+% \textcite{BIBTEXKEY} => Auteur (jaartal): voor een narratieve referentie,
+% waar de naam van de auteur effectief een onderdeel is van de zin.
+
+\section{Methodologie}%
+\label{sec:methodologie}
+
+% TODO: (fase 5 - methodologie)
+
+Om de toegankelijkheid van openbare wifi-netwerken te evalueren, wordt eerst op basis van de literatuurstudie een lijst met functionele en toegankelijkheidsvereisten opgesteld. Aan de hand van deze vereisten wordt een selectie gemaakt van de meest geschikte verbindingsmethoden om verder te onderzoeken.
+Daarna worden deze uitgewerkt in een gecontroleerde testomgeving met virtuele machines waarop Linux draait en waarop captive portals en toegankelijke webinterfaces worden geconfigureerd. Met axe-core kan er de toegankelijkheid van de captive portal getest worden, deze gebruikt ook de WCAG-richtlijnen om zijn evaluatie uit te voeren. Na deze test wordt het portaal bijgewerkt zodat deze meer toegankelijk is, daarna wordt deze met axe-core opnieuw uitgevoerd. Indien er geen verbeteringen meer mogelijk zijn, wordt de captive portal getest door een representatieve groep van ongeveer 10 ouderen en 5-10 personen met een visuele beperking. De meetcriteria worden later besproken.
+\vspace{1em}
+
+Voor de test met de QR-code wordt een code gegenereerd die direct toegang biedt tot het wifi-netwerk. Deze wordt op minimaal A3-formaat afgedrukt om ook door personen die minder goed zien beter wordt waargenomen. De QR-code wordt geplaatst in een opvallend kader met contrasterende kleuren, zodat deze zich duidelijk onderscheidt van de achtergrond en snel herkenbaar is. De afdruk wordt op een zichtbare plaats gehangen om het natuurlijke zoekgedrag van de proefpersonen te observeren. Tijdens de testopdracht moeten de deelnemers de QR-code zelfstandig lokaliseren, scannen met hun eigen mobiele apparaat en succesvol inloggen op het netwerk. Hoe goed deze methode werkt, wordt pas in een later stadium van het onderzoek beoordeeld.
+\vspace{1em}
+
+NFC-tag wordt in een openbaar gebouw in de buurt van de ingang bevestigd met een informatie blad voor gebruik. In bibliotheken wordt er ook aangeraden om deze op verschillende plaatsen te bevestigen afhankelijk van de indeling van het gebouw, bijvoorbeeld aan een zithoek, op elke verdieping. Tijdens de praktijktest moeten de deelnemers de tag zelf vinden en gebruiken om verbinding te maken met het netwerk. De beoordeling van het gebruik en de effectiviteit van de NFC-tag vindt eveneens in een latere fase plaats.
+\vspace{1em}
+
+Bij elk onderdeel wordt het succes gemeten van het verbinden met het netwerk, de tijd die het kost, het aantal gemaakte fouten en de tevredenheid via de System Usability Scale (SUS) dit in vergelijking met de verschillende methoden.De resultaten worden vergeleken tussen de verschillende verbindingsmethoden. 
+In de laatste fase worden alle data uit de voorgaande fasen geanalyseerd om conclusies te trekken over de effectiviteit van de methoden. De resultaten hiervan worden meegedeeld in het volgende onderdeel van onze paper.
+
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    title height=0.8,
+    title/.style={fill=blue!30, font=\small},
+    bar/.style={fill=blue!60},
+    bar height=0.5,
+    x unit=0.5cm, % kleinere breedte per tijdseenheid
+    y unit chart=0.5cm, % minder hoogte per balk
+    %xshift=-1cm, % iets naar links
+    bar label font=\small
+    ]{1}{12}
+    
+    \gantttitle{Fasen Methodologie}{12} \\
+    \gantttitlelist{1,...,12}{1} \\
+    \ganttbar{Vereisten}{1}{2} \\
+    \ganttbar{PoC}{2}{4} \\
+    \ganttbar{WCAG Test}{4}{6} \\
+    \ganttbar{Praktijktest}{6}{8} \\
+    \ganttbar{Metingen}{8}{10} \\
+    \ganttbar{Conclusie}{10}{12} \\
+\end{ganttchart}
+
+% Snippet voor een afbeelding dat je bv kan gebruiken voor een Gantt-diagram.
+%
+% We gebruiken hier de figure*-omgeving zodat de figuur over beide kolommen
+% gespreid wordt voor betere leesbaarheid. Probeer de positionering van
+% figuren niet te manipuleren (met bv [ht!]), maar zorg altijd voor een
+% zinvol bijschrift en label, en refereer er naar in de tekst.
+%
+% Bij afbeeldingen die je overneemt, sluit je het bijschrift af met een
+% bronvermelding (commando \autocite).
+%
+% \begin{figure*}
+%   \centering
+%   \includegraphics[width=\textwidth]{example-image-16x9}
+%   \caption{\label{fig:gantt}Gantt diagram met de verschillende fasen en milestones van het onderzoek.}
+% \end{figure*}
+
+\section{Verwachte resultaten}%
+\label{sec:verwachte-resultaten}
+
+% TODO: (fase 6 - afwerking)
+
+Er wordt verwacht dat QR-codes een toegankelijke en gebruiksvriendelijke oplossing kunnen bieden voor het verbinden met openbare wifinetwerken, vooral voor ouderen en mensen met een visuele beperking. Volgens \textcite{Malwarebytes2024} kunnen QR-codes het gebruiksgemak van openbare wifi aanzienlijk verhogen, zolang ze goed zichtbaar zijn en compatibel zijn met hulpmiddelen zoals schermlezers. NFC-tags vormen een aanvullend alternatief, waarmee gebruikers met één aanraking verbinding kunnen maken. Daarom wordt verwacht dat beide methoden het zelfstandig gebruik van wifi voor deze doelgroepen bevorderen, terwijl verbeterde captive portals zorgen dat schermlezers de inhoud correct kunnen voorlezen.
+
+\section{Discussie, verwachte conclusie}%
+\label{sec:discussie-conclusie}
+
+Veel openbare netwerken zijn technisch ontoegankelijk voor ouderen en mensen met een visuele beperking. Onduidelijke loginprocedures en beperkte compatibiliteit met hulpmiddelen vormen hierbij de voornaamste drempels. Door de inzet van QR-codes, NFC-tags en captive portals, waarbij schermlezers kunnen voorlezen, kunnen deze obstakels verminderd worden. De toegankelijkheid vergroten is een belangrijke stap in de richting naar meer digitale inclusie in openbare ruimtes. Captive portals moeten in het algemeen veel toegankelijker worden voor mensen met een beperking. Zo wordt uiteindelijk bijgedragen aan een meer inclusieve en toekomstgerichte digitale samenleving.
+
+
+%------------------------------------------------------------------------------
+% Referentielijst
+%------------------------------------------------------------------------------
+% TODO: (fase 4) de gerefereerde werken moeten in BibTeX-bestand
+% bibliografie.bib voorkomen. Gebruik JabRef om je bibliografie bij te
+% houden.
+\clearpage
+\newpage
+
+\printbibliography[heading=bibintoc]
+%\bibliography{references}
+
+\end{document}
